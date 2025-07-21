@@ -1,10 +1,23 @@
 # Oresme
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.15833238.svg)](https://doi.org/10.5281/zenodo.15833238)
+[![Zenodo DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.15833238.svg)](https://doi.org/10.5281/zenodo.15833238)
 
 [![WorkflowHub DOI](https://img.shields.io/badge/DOI-10.48546/workflowhub.datafile.18.1-blue)](https://doi.org/10.48546/workflowhub.datafile.18.1)
 
 [![figshare DOI](https://img.shields.io/badge/DOI-10.6084/m9.figshare.29504708-blue)](https://doi.org/10.6084/m9.figshare.29504708)
+
+[![SciELO Preprints DOI](https://img.shields.io/badge/DOI-10.1590/SciELOPreprints.12584-blue)](https://doi.org/10.1590/SciELOPreprints.12584)
+
+[![preprints.ru DOI](https://img.shields.io/badge/DOI-10.24108/preprints-3113623-blue)](https://doi.org/10.24108/preprints-3113623)
+
+[![Authorea DOI](https://img.shields.io/badge/DOI-10.22541/au.175199926.64529709/v1-blue)](https://doi.org/10.22541/au.175199926.64529709/v1)
+
+[![Preprints DOI](https://img.shields.io/badge/DOI-10.20944/preprints202507.0781.v1-blue)](https://doi.org/10.20944/preprints202507.0781.v1)
+
+[![OSF DOI](https://img.shields.io/badge/DOI-10.17605/osf.io/68r4v-blue)](https://doi.org/10.17605/osf.io/68r4v)
+
+[![Knowledge Commons DOI](https://img.shields.io/badge/DOI-10.17613/gbdgx-d8y63-blue)](https://doi.org/10.17613/gbdgx-d8y63)
+
 
 [![Anaconda-Server Badge](https://anaconda.org/bilgi/oresme/badges/version.svg)](https://anaconda.org/bilgi/oresme)
 [![Anaconda-Server Badge](https://anaconda.org/bilgi/oresme/badges/latest_release_date.svg)](https://anaconda.org/bilgi/oresme)
@@ -199,6 +212,22 @@ If this library was useful to you in your research, please cite us. Following th
 ### APA
 
 ```
+Keçeci, M. (2025). Echoes of Constancy: Waves of Change in the Keçeci and Oresme Sequences. In SciELO Preprints. https://doi.org/10.1590/SciELOPreprints.12584
+
+Keçeci, M. (2025). Between Chaos and Order: A Behavioural Portrait of Keçeci and Oresme Numbers. preprints.ru. https://doi.org/10.24108/preprints-3113623
+
+Keçeci, M. (2025). Analysing the Dynamic and Static Structures of Keçeci and Oresme Sequences. Authorea. https://doi.org/10.22541/au.175199926.64529709/v1
+
+Keçeci, M. (2025). Dynamic Sequences Versus Static Sequences: Keçeci and Oresme Numbers in Focus. Preprints. https://doi.org/10.20944/preprints202507.0781.v1
+
+Keçeci, M. (2025). Mobility and Constancy in Mathematical Sequences: A Study on Keçeci and Oresme Numbers. OSF. https://doi.org/10.17605/osf.io/68r4v
+
+Keçeci, Mehmet (2025). Dynamic and Static Approaches in Mathematics: Investigating Keçeci and Oresme Sequences. Knowledge Commons. https://doi.org/10.17613/gbdgx-d8y63
+
+Keçeci, Mehmet (2025). Dynamic-Static Properties of Keçeci and Oresme Number Sequences: A Comparative Examination. figshare. Journal contribution. https://doi.org/10.6084/m9.figshare.29504960
+
+Keçeci, M. (2025). Variability and Stability in Number Sequences: An Analysis of Keçeci and Oresme Numbers. WorkflowHub. https://doi.org/10.48546/workflowhub.document.37.1
+
 Keçeci, M. (2025). Dynamic vs Static Number Sequences: The Case of Keçeci and Oresme Numbers. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.15833351
 
 Keçeci, M. (2025). Oresme. figshare. https://doi.org/10.6084/m9.figshare.29504708
@@ -211,6 +240,8 @@ Keçeci, M. (2025). Oresme (0.1.0). Open Science Articles (OSAs), Zenodo. https:
 ### Chicago
 
 ```
+Keçeci, Mehmet. Echoes of Constancy: Waves of Change in the Keçeci and Oresme Sequences. In SciELO Preprints, 2025. https://doi.org/10.1590/SciELOPreprints.12584
+
 Keçeci, Mehmet. Dynamic vs Static Number Sequences: The Case of Keçeci and Oresme Numbers. Open Science Articles (OSAs), Zenodo, 2025. https://doi.org/10.5281/zenodo.15833351
 
 Keçeci, Mehmet. Oresme. figshare, 2025. https://doi.org/10.6084/m9.figshare.29504708
@@ -227,4 +258,3 @@ Keçeci, Mehmet. Oresme. Open Science Articles (OSAs), Zenodo, 2025. https://doi
 ```
 This project is licensed under the MIT License.
 ```
-
