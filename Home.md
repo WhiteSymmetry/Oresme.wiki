@@ -24,7 +24,7 @@
 [![Anaconda-Server Badge](https://anaconda.org/bilgi/oresme/badges/platforms.svg)](https://anaconda.org/bilgi/oresme)
 [![Anaconda-Server Badge](https://anaconda.org/bilgi/oresme/badges/license.svg)](https://anaconda.org/bilgi/oresme)
 [![Open Source](https://img.shields.io/badge/Open%20Source-Open%20Source-brightgreen.svg)](https://opensource.org/)
-[![MIT License](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![AGPL-3.0 license](https://img.shields.io/badge/License-AGPL-yellow.svg)](https://opensource.org/license/agpl-v3)
 
 [![Python CI](https://github.com/WhiteSymmetry/Oresme/actions/workflows/python_ci.yml/badge.svg?branch=main)](https://github.com/WhiteSymmetry/Oresme/actions/workflows/python_ci.yml)
 [![codecov](https://codecov.io/gh/WhiteSymmetry/Oresme/graph/badge.svg?token=04SY6XPZAQ)](https://codecov.io/gh/WhiteSymmetry/Oresme)
@@ -64,10 +64,10 @@
             </td>
         </tr>
         <tr>
-            <td style="text-align: center;">License: MIT</td>
+            <td style="text-align: center;">License: AGPL</td>
             <td style="text-align: center;">
-                <a href="https://opensource.org/licenses/MIT">
-                    <img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License" height="18"/>
+                <a href="https://opensource.org/license/agpl-v3">
+                    <img src="https://img.shields.io/badge/License-AGPL-yellow.svg" alt="License" height="18"/>
                 </a>
             </td>
         </tr>
@@ -86,6 +86,13 @@ Oresme numbers refer to the sums related to the harmonic series.
 2. **Harmonik sayılar** (\( H_n = 1 + \frac{1}{2} + \cdots + \frac{1}{n} \)).  
 Bu sayılar, analiz ve sayı teorisinde önemli rol oynar.
 
+Bu modül (Numba/JAX olmadan) şunları sağlar:
+- Harmonik sayı hesaplamaları (kesirli tam sonuçlar ve kayan noktalı)
+- Oresme dizisi (n / 2^n) üretimi
+- ℓ² (Hilbert uzayı) aidiyet testleri (matematiksel olarak doğru)
+- Dizi analizi ve karşılaştırma yardımcıları
+- Yaklaştırım yöntemleri ve yakınsama analizi
+
 ---
 
 ### **English Definition:**
@@ -93,6 +100,13 @@ Bu sayılar, analiz ve sayı teorisinde önemli rol oynar.
 1. The **\( \frac{n}{2^n} \) sequence** (Oresme's original work),  
 2. **Harmonic numbers** (\( H_n = 1 + \frac{1}{2} + \cdots + \frac{1}{n} \)).  
 These numbers play a key role in analysis and number theory.
+
+This module provides (without Numba/JAX):
+- Harmonic number calculations (exact fractions and floating point)
+- Oresme sequence (n / 2^n) generation
+- Hilbert space (ℓ²) membership tests (mathematically sound)
+- Sequence analysis and comparison utilities
+- Approximation methods and convergence analysis
 
 ---
 
